@@ -34,7 +34,7 @@ jobs:
 
       - name: Install Node dependencies (root)
         run: |
-          npm ci --no-audit --no-fund
+          npm c --no-audit --no-fund
 
       - name: Install Node dependencies
         working-directory: "./Source Files/Mocks"
